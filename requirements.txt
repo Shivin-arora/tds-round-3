@@ -3,9 +3,6 @@ uvicorn
 streamlit
 pandas
 numpy
-scikit-learn
-pickle
+scikit-learn==1.6.1
 requests
 plotly
-pydantic
-
